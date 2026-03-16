@@ -89,7 +89,7 @@ Private - Dự án học tập
 
 ## 👨‍💻 Author
 
-Dự án được phát triển bởi [Your Name]
+Dự án được phát triển bởi [Phan Quooc Duy]
 
 ---
 
